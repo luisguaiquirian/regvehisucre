@@ -1,0 +1,18 @@
+#creacion tabla "gasolineras"
+#creacion tabla "tipo_gsolina"
+#creacion tabla "almacenes_gasolina"
+#agregado a la tabal perfiles los vaores gasolineras(8) y bomberos(9)
+#creacion de la tabla planificacion
+#creacion de la tabla planificacion_unidades
+#agregar a la tabla unidades estatus_gasolina, historico_gasolina,ultima_fecha
+
+/****180520***/
+#agregar una columna hora en la tabla 'planificacion_unidades'
+#eliminar la columna hora de la tabla 'planioficacion'
+
+/*180520*/
+#crear tabla 'gasolineras_guia'
+
+/*28-05-20*/
+#creacion de una tabla gasolineras_despacho
+#no_censados
